@@ -29,7 +29,7 @@
 
 Name:             kmod-%{pkg}
 Version:          5.4
-Release:          1%{?dist}
+Release:          2%{?dist}
 Summary:          nVidia SATA Controller (%{pkg}) driver
 
 License:          GPLv2
@@ -167,5 +167,8 @@ fi
 
 
 %changelog
+* Wed Aug 11 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.4-2
+- Rebuild for 4.18.0-305.12.1.el8_4
+
 * Wed Aug 11 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.4-1
 - Initial version
