@@ -128,18 +128,3 @@ fi
 %changelog
 * Tue Sep 28 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.4-5
 - Convert to kABI tracking kmod package (kernel >= 4.18.0-305.7.1.el8_4)
-
-* Wed Sep 15 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.4-4
-- Rebuild for 4.18.0-305.19.1.el8_4
-
-* Thu Sep  9 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.4-3
-- Set specific kernel version to use
-- Add Provides kernel-modules
-- Add .%{_arch} to kernel-modules provides version
-- Rebuild for 4.18.0-305.17.1.el8_4
-
-* Wed Aug 11 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.4-2
-- Rebuild for 4.18.0-305.12.1.el8_4
-
-* Wed Aug 11 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.4-1
-- Initial version
