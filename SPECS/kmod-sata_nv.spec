@@ -18,8 +18,8 @@
 
 
 Name:             kmod-%{pkg}
-Version:          5.4
-Release:          6%{?dist}
+Version:          5.14
+Release:          1%{?dist}
 Summary:          nVidia SATA Controller (%{pkg}) driver
 
 License:          GPLv2
@@ -126,6 +126,9 @@ fi
 
 
 %changelog
+* Tue Jan 11 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14-1
+- Update to v5.14 (328e7be0316b)
+
 * Mon Jan 10 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.4-6
 - Rebuild for 4.18.0-358.el8
 
