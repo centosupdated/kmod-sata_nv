@@ -21,7 +21,7 @@
 
 Name:             kmod-%{pkg}
 Version:          4.18.0.358
-Release:          1%{?dist}
+Release:          2%{?dist}
 Summary:          nVidia SATA Controller (%{pkg}) driver
 
 License:          GPLv2 and GPLv2+
@@ -29,7 +29,7 @@ URL:              https://www.kernel.org/
 
 Source0:          %{pkg}-%{driver_version}.tar.xz
 
-ExclusiveArch:    x86_64
+ExclusiveArch:    x86_64 ppc64le
 
 BuildRequires:    elfutils-libelf-devel
 BuildRequires:    gcc
@@ -128,6 +128,9 @@ fi
 
 
 %changelog
+* Sat Jan 22 2022 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.358-2
+- Enable ppc64le
+
 * Mon Jan 17 2022 Kmods SIG <sig-kmods@centosproject.org> - 4.18.0.358-1
 - Update to 4.18.0-358.el8
 
